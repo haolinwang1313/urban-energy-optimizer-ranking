@@ -1,25 +1,15 @@
 # Surrogate-conditioned optimizer ranking in block-scale urban energy design: A comparison of policy learning and Pareto search
 
-[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.apenergy.2026.128733-blue.svg)](https://doi.org/10.1016/j.apenergy.2026.128733)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-%3E%3D3.10-blue.svg)](https://www.python.org/)
-[![Journal](https://img.shields.io/badge/Journal-Applied%20Energy-2f855a.svg)](https://www.sciencedirect.com/journal/applied-energy)
+[![Journal](https://img.shields.io/badge/Journal-Applied%20Energy-2f855a.svg)](https://doi.org/10.1016/j.apenergy.2026.128733)
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.apenergy.2026.128733-2b6cb0.svg)](https://doi.org/10.1016/j.apenergy.2026.128733)
+[![License](https://img.shields.io/badge/License-MIT-dd6b20.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-%3E%3D3.10-805ad5.svg)](https://www.python.org/)
 
-This repository accompanies the paper ["Surrogate-conditioned optimizer ranking in block-scale urban energy design: A comparison of policy learning and Pareto search"](https://doi.org/10.1016/j.apenergy.2026.128733). It provides the Python package, canonical 2000-row analytic-response dataset, processed optimizer and sensitivity results, figure-data tables, and validation documentation used for lightweight inspection and reproducibility checks.
+This repository accompanies the paper **"Surrogate-conditioned optimizer ranking in block-scale urban energy design: A comparison of policy learning and Pareto search"** (*Applied Energy*, 2026). It contains the Python package, canonical 2000-row analytic-response dataset, processed optimizer and sensitivity results, figure-data tables, and validation documentation used for lightweight inspection and reproducibility checks.
 
 ## Publication
 
-**Surrogate-conditioned optimizer ranking in block-scale urban energy design: A comparison of policy learning and Pareto search**
-
-[*Applied Energy*](https://doi.org/10.1016/j.apenergy.2026.128733)
-
-2026-12 | Journal article (Version of Record) | Accepted 2026-08-23
-
-Volume 426, Article 128733
-
-DOI: [10.1016/j.apenergy.2026.128733](https://doi.org/10.1016/j.apenergy.2026.128733)
-
-Authors: Haolin Wang; Zhi Wu; Wei Gu; Xiao Zhang; Pengxiang Liu; Qirun Sun; Wei Wang
+H. Wang, Z. Wu, W. Gu, X. Zhang, P. Liu, Q. Sun, and W. Wang, "Surrogate-conditioned optimizer ranking in block-scale urban energy design: A comparison of policy learning and Pareto search," *Applied Energy*, vol. 426, Art. no. 128733, 2026. [https://doi.org/10.1016/j.apenergy.2026.128733](https://doi.org/10.1016/j.apenergy.2026.128733)
 
 ## Overview
 
@@ -57,6 +47,7 @@ The canonical dataset uses `fallback_analytic` response generation. It is not a 
 |-- tests/                                   # Public unit and data-contract tests
 |-- pyproject.toml
 |-- uv.lock
+|-- CITATION.cff
 |-- LICENSE
 `-- README.md
 ```
@@ -131,22 +122,21 @@ See `docs/reproducibility.md` for supported checks, row-count expectations, and 
 
 ## Citation
 
-Please cite the accompanying article:
-
-> H. Wang, Z. Wu, W. Gu, X. Zhang, P. Liu, Q. Sun, and W. Wang, "Surrogate-conditioned optimizer ranking in block-scale urban energy design: A comparison of policy learning and Pareto search," *Applied Energy*, vol. 426, Art. no. 128733, 2026. https://doi.org/10.1016/j.apenergy.2026.128733
+If this repository is useful in your research, please cite the paper:
 
 ```bibtex
-@article{wang2026surrogate,
-  title = {Surrogate-conditioned optimizer ranking in block-scale urban energy design: A comparison of policy learning and Pareto search},
-  author = {Wang, Haolin and Wu, Zhi and Gu, Wei and Zhang, Xiao and Liu, Pengxiang and Sun, Qirun and Wang, Wei},
+@article{wang2026optimizer,
+  title   = {Surrogate-conditioned optimizer ranking in block-scale urban energy design: A comparison of policy learning and Pareto search},
+  author  = {Wang, Haolin and Wu, Zhi and Gu, Wei and Zhang, Xiao and Liu, Pengxiang and Sun, Qirun and Wang, Wei},
   journal = {Applied Energy},
-  volume = {426},
-  pages = {128733},
-  year = {2026},
-  doi = {10.1016/j.apenergy.2026.128733}
+  volume  = {426},
+  pages   = {128733},
+  year    = {2026},
+  doi     = {10.1016/j.apenergy.2026.128733},
+  url     = {https://doi.org/10.1016/j.apenergy.2026.128733}
 }
 ```
 
 ## License
 
-This project is licensed under the MIT License. See `LICENSE`.
+This project is licensed under the [MIT License](LICENSE).
